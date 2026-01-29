@@ -6,8 +6,8 @@ I'm a developer who is passionate about building great software and learning new
 
 ## What I'm up to
 
-- 🔭 Exploring new projects and opportunities
-- 🌱 Constantly learning and improving my skills
-- 🤝 Open to collaboration and connecting with others
+- 🔭 **Exploring** new projects and opportunities
+- 🌱 Constantly **learning** and improving my skills
+- 🤝 **Open to collaboration** and connecting with others
 
-Feel free to explore my repositories to see what I've been building!
+[Feel free to explore my repositories to see what I've been building!](?tab=repositories)
